@@ -288,3 +288,5 @@ But ijkplayer is also based on other different projects under various licenses, 
 - 上游：bilibili/ijkplayer（未归档，末次提交 2024-08）
 - 许可：GPL-2.0（**归内**：仅保存研究与深读，不进对外服务）
 - 保存定位：架构深读素材
+- 保存价值：移动端播放器内核样本：FFmpeg 移植与性能优化的工程参考
+- 利用方案：深读（播放器架构）；GPL 传染归内不对外服务；考题已提炼
