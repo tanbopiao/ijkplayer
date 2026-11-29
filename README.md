@@ -278,3 +278,13 @@ ijkplayer is licensed under LGPLv2.1 or later, so itself is free for commercial 
 But ijkplayer is also based on other different projects under various licenses, which I have no idea whether they are compatible to each other or to your product.
 
 [IANAL](https://en.wikipedia.org/wiki/IANAL), you should always ask your lawyer for these stuffs before use it in your product.
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：bilibili/ijkplayer（未归档，末次提交 2024-08）
+- 许可：GPL-2.0（**归内**：仅保存研究与深读，不进对外服务）
+- 保存定位：架构深读素材
