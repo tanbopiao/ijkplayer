@@ -290,3 +290,9 @@ But ijkplayer is also based on other different projects under various licenses, 
 - 保存定位：架构深读素材
 - 保存价值：移动端播放器内核样本：FFmpeg 移植与性能优化的工程参考
 - 利用方案：深读（播放器架构）；GPL 传染归内不对外服务；考题已提炼
+
+
+## Preservation note
+
+This repository is a preservation fork of bilibili/ijkplayer. The upstream project has been inactive for an extended period; This fork keeps the code
+publicly accessible for study and reference. The original license terms apply.
